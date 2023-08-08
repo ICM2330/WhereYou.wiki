@@ -10,3 +10,10 @@ Natalia Mejía Estrada
 
 * Estudiante de quinto semestre de ingeniería de sistemas
 * Tengo experiencia de programación en Java y C++.
+
+Daniel Stiven Florido Saez
+
+<img src= "https://avatars.githubusercontent.com/u/70490376?v=4" width="200">
+
+* Estudiante Septimo semestre de ingenieria de sistemas
+* Experiencia en Java, Python y C++
