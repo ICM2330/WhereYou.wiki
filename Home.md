@@ -8,7 +8,7 @@
 
 Natalia Mejía Estrada
 
-<img src="https://github.com/Natal-ia/PersonalProjects/blob/5a8bbfe3446bc9744abd94941db1b3fffe64ec97/WhatsApp%20Image%202023-05-09%20at%207.03.55%20AM%20(1).jpeg" alt= “” width="200" height="">
+<img src="https://github.com/Natal-ia/PersonalProjects/blob/5a8bbfe3446bc9744abd94941db1b3fffe64ec97/WhatsApp%20Image%202023-05-09%20at%207.03.55%20AM%20(1).jpeg" alt= “” width="200">
 
 > * Estudiante de quinto semestre de ingeniería de sistemas
 > * Tengo experiencia de programación en Java y C++.
@@ -37,7 +37,7 @@ Nicolás Alberto Reyes Díaz
 
 Brayan Steven Carrillo Mora
 
-![WIN_20230423_15_48_35_Pro (3)](https://github.com/ICM2330/WhereYou/assets/104543248/f71d1446-fd91-49a9-9bc9-dab600da7095)
+
 
 
 > * Estudiante septimo semestre de ingeniería de sistemas
