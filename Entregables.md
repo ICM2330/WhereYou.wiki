@@ -11,19 +11,18 @@ Los siguientes diagramas corresponden a los principales casos de uso, identifica
 
 1. Iniciar sesión <br>
 
-![Caso de uso - Iniciar sesión](https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Iniciar%20sesi%C3%B3n.png=200x200)
+<img src="https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Iniciar%20sesi%C3%B3n.png" height=20% width=20%>
 
 2. Configurar perfil <br>
 
-![Caso de uso - Configurar perfil](https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Configurar%20perfil.png)
+<img src="https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Configurar%20perfil.png" height=20% width=20%>
 
 3. Crear grupo <br>
-
-![Caso de uso - Crear grupo](https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Crear%20grupo.png)
+<img src="https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Crear%20grupo.png" height=20% width=20%>
 
 4. Iniciar conversación <br>
 
-![Caso de uso - Iniciar conversación](https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Iniciar%20conversaci%C3%B3n.png)
+<img src="https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Iniciar%20conversaci%C3%B3n.png" height=20% width=20%>
 
 ## Pantallas principales:
 
