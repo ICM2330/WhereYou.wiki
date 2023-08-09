@@ -4,6 +4,8 @@
 
 ## Diagrama de clases:
 
+[WhereYou 1.0.pdf](https://github.com/ICM2330/WhereYou/files/12303546/WhereYou.1.0.pdf)
+
 
 ## Diagrama de casos de uso:
 
