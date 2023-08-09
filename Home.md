@@ -42,3 +42,10 @@ Brayan Steven Carrillo Mora
 > * Estudiante en séptimo semestre de ingeniería de sistemas
 > * Experiencia en Java, C++, C, Scala, JavaScript y Python
 
+Jaime Arturo Lepeley Lima
+
+<img src="https://github.com/ICM2330/WhereYou/assets/124001481/61492bb0-18ac-43a2-b436-bcc75b3813c6" width=30%, height=30%>
+
+* Estudiante de ingeniera de sistemas
+* Experiencia con C#, C++, Java
+
