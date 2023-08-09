@@ -17,3 +17,12 @@ Daniel Stiven Florido Saez
 
 * Estudiante Septimo semestre de ingenieria de sistemas
 * Experiencia en Java, Python y C++
+
+Nicolás Alberto Reyes Díaz
+
+![WIN_20230423_15_48_35_Pro (3)](https://github.com/ICM2330/WhereYou/assets/104543248/f71d1446-fd91-49a9-9bc9-dab600da7095)
+
+
+* Estudiante Quinto semestre de ingeniería de sistemas
+* Experiencia en Java, C++, C y Oracle-SQL
+
