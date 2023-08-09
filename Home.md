@@ -8,7 +8,7 @@
 
 Natalia Mejía Estrada
 
-<img src="https://github.com/Natal-ia/PersonalProjects/blob/5a8bbfe3446bc9744abd94941db1b3fffe64ec97/WhatsApp%20Image%202023-05-09%20at%207.03.55%20AM%20(1).jpeg" width="200">
+<img src="https://github.com/Natal-ia/PersonalProjects/blob/5a8bbfe3446bc9744abd94941db1b3fffe64ec97/WhatsApp%20Image%202023-05-09%20at%207.03.55%20AM%20.jpeg" width="200">
 
 > * Estudiante de quinto semestre de ingeniería de sistemas
 > * Tengo experiencia de programación en Java y C++.
