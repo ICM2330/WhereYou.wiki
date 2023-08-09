@@ -34,3 +34,12 @@ Nicolás Alberto Reyes Díaz
 
 
 ***
+
+Brayan Steven Carrillo Mora
+
+![WIN_20230423_15_48_35_Pro (3)](https://github.com/ICM2330/WhereYou/assets/104543248/f71d1446-fd91-49a9-9bc9-dab600da7095)
+
+
+> * Estudiante septimo semestre de ingeniería de sistemas
+> * Experiencia en Java, C++, C, Scala, JavaScript y Python
+
