@@ -38,7 +38,7 @@ Nicolás Alberto Reyes Díaz
 Brayan Steven Carrillo Mora
 
 
-![Profile picture Brayan Carrillo](https://avatars.githubusercontent.com/u/73810142?s=400&u=c148fcd09ac74553134e4035e1d63e925416f5b7&v=4)
+![Profile picture Brayan Carrillo](https://avatars.githubusercontent.com/u/73810142?v=4 width="200")
 
 > * Estudiante septimo semestre de ingeniería de sistemas
 > * Experiencia en Java, C++, C, Scala, JavaScript y Python
