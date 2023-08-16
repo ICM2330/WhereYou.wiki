@@ -2,12 +2,18 @@
 
 ***
 
-## Diagrama de clases:
+## Diagrama de clases
+
+A continuación se muestra el diagrama de clases de la aplicación WhereYou
+
+<img src= "https://github.com/ICM2330/WhereYou/blob/main/Diagrama%20de%20Clases/Screenshot%202023-08-16%20085459.png?raw=true" width=100%>
+
+En formato pdf
 
 [WhereYou 1.0.pdf](https://github.com/ICM2330/WhereYou/files/12303546/WhereYou.1.0.pdf)
 
 
-## Diagrama de casos de uso:
+## Diagrama de casos de uso
 
 Los siguientes diagramas corresponden a los principales casos de uso, identificados mediante el levantamiento de requisitos previo.
 
@@ -26,7 +32,7 @@ Los siguientes diagramas corresponden a los principales casos de uso, identifica
 
 <img src="https://github.com/ICM2330/WhereYou/blob/53acecd1c47590d14064e4176fd8f2dbaf5d152b/Casos%20de%20uso/CU%20-%20Iniciar%20conversaci%C3%B3n.png" height=85% width=85%>
 
-## Pantallas principales:
+## Pantallas principales
 
 A continuación se presentan las pantallas principales, creadas en la pagina marvelapp:<br>
 
