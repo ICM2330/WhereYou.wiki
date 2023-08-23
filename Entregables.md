@@ -34,6 +34,8 @@ Los siguientes diagramas corresponden a los principales casos de uso, identifica
 
 ## Pantallas principales
 
+### Prototipo en Marvel App: https://marvelapp.com/prototype/jj517b0
+
 A continuación se presentan las pantallas principales, creadas en la pagina marvelapp:<br>
 
 ### ### Enlace del prototipo: https://marvelapp.com/prototype/jj517b0 
