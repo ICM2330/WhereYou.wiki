@@ -36,6 +36,8 @@ Los siguientes diagramas corresponden a los principales casos de uso, identifica
 
 A continuación se presentan las pantallas principales, creadas en la pagina marvelapp:<br>
 
+### ### Enlace del prototipo: https://marvelapp.com/prototype/jj517b0 
+
 1. Inicio de la aplicación<br>
 
 ![](https://github.com/ICM2330/WhereYou/blob/main/wikiImages/1.%20Inicio.png?raw=true)
