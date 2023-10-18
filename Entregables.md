@@ -79,3 +79,5 @@ A continuación se presentan las pantallas principales, creadas en la pagina mar
 10. Crear Grupo<br>
 
 ![](https://github.com/ICM2330/WhereYou/blob/main/wikiImages/10.%20crearGrupo.png?raw=true)
+
+## Historias de usuario
