@@ -80,4 +80,15 @@ A continuación se presentan las pantallas principales, creadas en la pagina mar
 
 ![](https://github.com/ICM2330/WhereYou/blob/main/wikiImages/10.%20crearGrupo.png?raw=true)
 
-## Historias de usuario
+## Historias de usuario<br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20082749.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20082833.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20082908.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20082928.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083001.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083028.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083058.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083126.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083148.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083208.png?raw=true" width="100%"><br>
+<img src="https://github.com/ICM2330/WhereYou/blob/main/Casos%20de%20uso/Captura%20de%20pantalla%202023-10-18%20083227.png?raw=true" width="100%"><br>
