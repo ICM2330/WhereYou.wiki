@@ -54,10 +54,3 @@
 > * Estudiante de ingeniera de sistemas
 > * Experiencia con C#, C++, Java
 ***
-#### Juan Fernando Jaimes Zuluaga
-
-<p align= "center">
-<img align= "center" src="https://github.com/ICM2330/WhereYou/assets/72813420/30af9893-def5-4366-bcb3-9478bf640511" width= "30%">
-
-> * Estudiante de ingeniería de sistemas
-> * Desarrollo en Java, C/C++, Python
