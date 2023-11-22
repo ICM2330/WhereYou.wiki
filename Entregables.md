@@ -6,7 +6,7 @@
 
 A continuación se muestra el diagrama de clases de la aplicación WhereYou
 
-<img src= "https://github.com/ICM2330/WhereYou/blob/main/Diagrama%20de%20Clases/Screenshot%202023-08-16%20085459.png?raw=true" width=100%>
+<img src= "https://github.com/ICM2330/WhereYou/blob/805dfb3aa7d249a82043c6f8f1e522f23da44e52/Diagrama%20de%20Clases/Proyecto%202.jpg" width=100%>
 
 En formato pdf
 
